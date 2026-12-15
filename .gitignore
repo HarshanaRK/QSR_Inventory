@@ -1,6 +1,4 @@
 __pycache__/
 *.pyc
 application.log
-.venv/
-venv/
 output/
