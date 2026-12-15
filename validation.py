@@ -34,5 +34,5 @@ def parse_quantity(value, file_name, row_number):
 
         raise DataValidationError(
             f"{file_name}, row {row_number}: "
-            f"Invalid quantity {value!r}: {error}"
+            f"Invalid quantity detected {value!r}: {error}" #change made
         ) from error
