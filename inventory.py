@@ -636,7 +636,7 @@ class InventoryAnalyzer(BaseAnalyzer):
 
         report_rows = self.generate_report()
 
-        logger.info("Inventory analysis done") #change made
+        logger.info("Inventory analysis done !!!") #change made
 
         # Generate separate TXT report
         logger.info("Generating text mismatch report")
